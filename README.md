@@ -70,6 +70,9 @@ python scripts/visual_qa.py --input path/to/preview.png --rubric web_ui --dry-ru
 
 ### Run Live Scoring (Requires `GEMINI_API_KEY`)
 
+> [!TIP]
+> **Free tier is more than enough for daily use.** `gemini-decision-1` is available on the **Gemini API Free Tier** (get a free key in [Google AI Studio](https://aistudio.google.com/apikey), no credit card needed) and generates **0 output tokens**. Even on the Paid Tier, input is only `$0.10 / 1M tokens` — a typical multi-round polish costs fractions of a cent.
+
 ```bash
 # PowerShell
 $env:GEMINI_API_KEY="your-gemini-api-key"

@@ -70,6 +70,9 @@ python scripts/visual_qa.py --input path/to/preview.png --rubric web_ui --dry-ru
 
 ### 运行真实视觉打分（需配置 `GEMINI_API_KEY`）
 
+> [!TIP]
+> **免费额度完全够日常使用。** `gemini-decision-1` 支持 **Gemini API 免费层**（前往 [Google AI Studio](https://aistudio.google.com/apikey) 即可免费申请 Key，无需绑卡），且每次打分**零输出 Token**；即便在付费层，输入也仅 `$0.10 / 100 万 tokens`，日常多轮爬坡几乎零成本。
+
 ```bash
 # Windows PowerShell
 $env:GEMINI_API_KEY="your-gemini-api-key"
