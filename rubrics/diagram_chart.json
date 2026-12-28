@@ -1,0 +1,76 @@
+{
+  "name": "diagram_chart",
+  "description": "Data visualizations, scientific plots, Mermaid/SVG architecture diagrams, flowcharts, and infographics.",
+  "hard_gates": [
+    {
+      "id": "label_overlap_or_truncation",
+      "instructions": "Are any axis labels, node titles, legends, or data annotations overlapping each other, crossing lines illegibly, or getting truncated?",
+      "true_description": "Labels collide with other text, data marks, or connectors, or are cut off before finishing.",
+      "false_description": "All labels, legends, and annotations sit cleanly with zero overlap or truncation.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "illegible_or_missing_labels",
+      "instructions": "Are critical titles, axis units, legends, or key node labels missing or too small/low-contrast to read?",
+      "true_description": "Essential context (axes, legend, or core node text) is absent or unreadable.",
+      "false_description": "All essential titles, labels, and legends are present and clearly legible.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "broken_connectors_or_clipping",
+      "instructions": "Are any arrows, connectors, plot bars, or diagram boxes visibly disconnected, misaligned, or clipped at the canvas edge?",
+      "true_description": "Arrows detach from nodes, lines route chaotically through boxes, or elements are cut off at the edges.",
+      "false_description": "All connectors, nodes, and chart elements connect cleanly and stay inside the canvas.",
+      "fail_when": "true",
+      "threshold": 0.25
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "clarity_and_comprehension",
+      "weight": 0.35,
+      "instructions": "How quickly and accurately can a reader understand the core relationship, trend, or system architecture shown?",
+      "criteria": [
+        "Confusing: tangled paths or cluttered data make the core message difficult to decode.",
+        "Decodable with effort: the information is present, but the viewer must trace carefully to grasp the takeaway.",
+        "Clear and logical: data or system flow is organized cleanly so key insights stand out quickly.",
+        "Publication-grade clarity: complex structure or data becomes effortlessly intuitive within seconds."
+      ]
+    },
+    {
+      "id": "structural_layout_and_flow",
+      "weight": 0.25,
+      "instructions": "How clean is the spatial arrangement, directional flow, edge routing, and visual grouping?",
+      "criteria": [
+        "Spaghetti or cramped: excessive line crossings, uneven spacing, and weak grouping.",
+        "Functional layout: general direction is readable, though spacing, alignment, or routing looks rough.",
+        "Disciplined layout: clean directional flow, logical grouping/clusters, and minimal edge crossings.",
+        "Precision architecture: crisp grid alignment, effortless flow, and balanced whitespace throughout."
+      ]
+    },
+    {
+      "id": "typography_and_labeling",
+      "weight": 0.20,
+      "instructions": "How crisp, consistent, and well-scaled are the titles, annotations, axis ticks, and node labels?",
+      "criteria": [
+        "Inconsistent or hard to read: tiny text, uneven sizing, or cluttered annotation style.",
+        "Adequate labeling: readable overall, but typographic hierarchy between title, groups, and details is flat.",
+        "Clean labeling: consistent font sizing, crisp hierarchy, and concise, scannable text.",
+        "Journal/editorial-grade labeling: razor-sharp typographic hierarchy and zero visual noise."
+      ]
+    },
+    {
+      "id": "visual_encoding_and_polish",
+      "weight": 0.20,
+      "instructions": "How purposeful and aesthetically refined are the color encoding, stroke weights, and overall graphic finish?",
+      "criteria": [
+        "Harsh or noisy: rainbow clutter, heavy distracting gridlines, or default unstyled appearance.",
+        "Serviceable styling: colors distinguish categories, but visual polish feels basic or dated.",
+        "Thoughtful encoding: restrained, accessible palette, clean stroke hierarchy, and low chartjunk.",
+        "Publication-ready craft: purposeful semantic color coding, subtle visual polish, and crisp modern aesthetics."
+      ]
+    }
+  ]
+}

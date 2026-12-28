@@ -1,0 +1,68 @@
+{
+  "name": "graphic_design",
+  "description": "Posters, video thumbnails, blog/article covers, social media cards, and promotional banners.",
+  "hard_gates": [
+    {
+      "id": "unreadable_headline_or_clipping",
+      "instructions": "Is the main headline, title, or key badge clipped by the canvas edge, misspelled/garbled, or unreadable against its background?",
+      "true_description": "Headline text is cut off, garbled, distorted, or has insufficient contrast to read quickly.",
+      "false_description": "All headline and key display text is intact, spelled cleanly, and clearly legible.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "severe_visual_artifact",
+      "instructions": "Are there jarring visual defects such as broken cutouts, distorted anatomy/objects, unintended watermarks, or harsh compositing seams?",
+      "true_description": "Obvious generation glitches, jagged masking artifacts, accidental watermarks, or broken visual elements.",
+      "false_description": "Visual elements are cleanly rendered and seamlessly composited.",
+      "fail_when": "true",
+      "threshold": 0.25
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "stopping_power_and_focal_point",
+      "weight": 0.35,
+      "instructions": "How immediately eye-catching is the design, and how clearly does a single strong focal point command attention?",
+      "criteria": [
+        "Forgettable or noisy: no dominant focal point; elements fight for attention and fail to draw the eye.",
+        "Mild interest: a subject exists, but the hook feels generic or visually flat at thumbnail scale.",
+        "Strong visual hook: clear focal anchor with appealing contrast that grabs attention quickly.",
+        "Scroll-stopping impact: unmistakable focal magnetism, dramatic clarity, and instant emotional or conceptual pull."
+      ]
+    },
+    {
+      "id": "composition_and_balance",
+      "weight": 0.25,
+      "instructions": "How well-balanced are the layout geometry, visual weight distribution, and use of negative space?",
+      "criteria": [
+        "Unbalanced: elements feel randomly placed, crowded into one corner, or awkwardly spaced.",
+        "Workable layout: basic arrangement holds together, but proportions or margins feel slightly off.",
+        "Well-balanced design: intentional visual weight, harmonious margins, and clean spatial rhythm.",
+        "Art-directed composition: dynamic tension, disciplined negative space, and effortless visual flow."
+      ]
+    },
+    {
+      "id": "typography_and_message_clarity",
+      "weight": 0.20,
+      "instructions": "How effectively does the display typography communicate the message at both full size and small preview scale?",
+      "criteria": [
+        "Weak messaging: cluttered wording, mismatched fonts, or illegible hierarchy at smaller sizes.",
+        "Adequate typography: message is understandable, though font choice or emphasis lacks punch.",
+        "Crisp display type: strong headline-to-subhead hierarchy, punchy phrasing, and easy readability.",
+        "Editorial-grade typography: expressive, cohesive type treatment that elevates the entire visual identity."
+      ]
+    },
+    {
+      "id": "color_harmony_and_finish",
+      "weight": 0.20,
+      "instructions": "How cohesive, appealing, and refined are the color palette, textures, and surface finish?",
+      "criteria": [
+        "Clashing or muddy: unpleasant color combinations, harsh saturation, or cheap visual effects.",
+        "Safe but plain: colors do not clash, yet the palette and finish feel generic or unpolished.",
+        "Harmonious and refined: cohesive palette, tasteful accents, and clean depth or texture.",
+        "Signature design finish: rich, intentional color harmony and refined art direction throughout."
+      ]
+    }
+  ]
+}

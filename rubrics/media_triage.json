@@ -1,0 +1,68 @@
+{
+  "name": "media_triage",
+  "description": "Batch screening and ranking of raw photos, generated image candidates, or short video clips.",
+  "hard_gates": [
+    {
+      "id": "unusable_blur_or_exposure",
+      "instructions": "Is the photo or clip ruined by severe motion blur, missed focus on the main subject, or extreme overexposure/underexposure?",
+      "true_description": "Main subject is severely out of focus, heavily blurred, blown out to pure white, or buried in dark shadows.",
+      "false_description": "Subject focus and exposure are clear and usable.",
+      "fail_when": "true",
+      "threshold": 0.30
+    },
+    {
+      "id": "corrupted_or_obstructed_frame",
+      "instructions": "Is the asset unusable due to severe visual artifacts, accidental obstruction (e.g., finger/object blocking lens), awkward cut-off subject, or corrupted frames?",
+      "true_description": "Severe distortion, accidental lens obstruction, awkward unintended cropping of the subject, or file corruption.",
+      "false_description": "The frame is intact, unobstructed, and cleanly captures the intended subject.",
+      "fail_when": "true",
+      "threshold": 0.25
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "subject_clarity_and_focus",
+      "weight": 0.30,
+      "instructions": "How sharp, clear, and well-defined is the primary subject of this photo or clip?",
+      "criteria": [
+        "Unclear subject: soft focus, distracting clutter, or hard to tell what the shot is about.",
+        "Acceptable clarity: subject is recognizable, though sharpness or separation from background is mediocre.",
+        "Crisp and clear: sharp focus on the subject with clean separation from the surroundings.",
+        "Standout sharpness and presence: tack-sharp subject detail and immediate visual clarity."
+      ]
+    },
+    {
+      "id": "composition_and_framing",
+      "weight": 0.25,
+      "instructions": "How appealing and intentional is the framing, perspective, and balance of the shot?",
+      "criteria": [
+        "Awkward snapshot: tilted horizon, cluttered edges, or poor subject placement.",
+        "Ordinary framing: centered or serviceable shot without notable compositional strength.",
+        "Well-framed shot: clean balance, pleasing perspective, and tidy edges.",
+        "Compelling composition: intentional framing, strong visual geometry, and natural depth."
+      ]
+    },
+    {
+      "id": "lighting_and_color_quality",
+      "weight": 0.25,
+      "instructions": "How flattering, balanced, and natural are the lighting and colors?",
+      "criteria": [
+        "Unflattering lighting: harsh shadows, muddy tones, or unpleasant color cast.",
+        "Flat or average lighting: evenly lit enough to use, but lacks warmth, depth, or vibrancy.",
+        "Pleasing light and color: natural skin/material tones, balanced contrast, and attractive atmosphere.",
+        "Rich, luminous quality: flattering directional light, vibrant yet natural color, and refined tonal range."
+      ]
+    },
+    {
+      "id": "visual_appeal_and_usability",
+      "weight": 0.20,
+      "instructions": "How immediately engaging, authentic, and ready-to-publish is this candidate?",
+      "criteria": [
+        "Low usability: dull, awkward timing, or requires heavy retouching to salvage.",
+        "Usable filler: fine as secondary B-roll or backup, but not a highlight.",
+        "Strong candidate: engaging moment or clean visual that is ready to feature with minimal edits.",
+        "Hero pick: memorable, expressive, and immediately publish-worthy."
+      ]
+    }
+  ]
+}

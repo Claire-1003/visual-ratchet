@@ -1,0 +1,76 @@
+{
+  "name": "web_ui",
+  "description": "Web applications, dashboards, landing pages, mobile interfaces, and interactive game UIs.",
+  "hard_gates": [
+    {
+      "id": "text_overlap_or_clipping",
+      "instructions": "Is any text visibly overlapping another element, clipped by its container, or overflowing awkwardly outside its intended bounds?",
+      "true_description": "Text collides with other text or UI controls, is cut off mid-word or mid-line unintentionally, or spills outside its card or viewport.",
+      "false_description": "All text fits cleanly within its containers with zero unintended overlap, collision, or clipping.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "broken_layout_or_assets",
+      "instructions": "Are there broken images, missing icons, unstyled raw HTML elements, or severely collapsed/misaligned layout regions?",
+      "true_description": "Visible broken image placeholders, raw unstyled controls, collapsed grids, or elements displaced out of the layout structure.",
+      "false_description": "All images, icons, and layout regions render intact and properly structured.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "unreadable_contrast",
+      "instructions": "Is any primary text, label, or interactive button unreadable due to poor color contrast against its background?",
+      "true_description": "Text or key controls blend into the background, making them hard or impossible to read at a glance.",
+      "false_description": "All text and interactive controls maintain clear, legible contrast against their backgrounds.",
+      "fail_when": "true",
+      "threshold": 0.25
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "visual_hierarchy",
+      "weight": 0.30,
+      "instructions": "How clear and effective is the visual hierarchy and scanability of this user interface?",
+      "criteria": [
+        "Chaotic or flat: no clear focal point, competing elements of equal weight, difficult to scan.",
+        "Weak hierarchy: primary heading or action is identifiable only with effort; secondary elements distract.",
+        "Clear hierarchy: deliberate typographic scale and visual grouping guide the eye from primary to secondary content.",
+        "Editorial-grade hierarchy: effortless instant scanability with crisp separation between hero, primary CTA, and supporting details."
+      ]
+    },
+    {
+      "id": "layout_and_alignment",
+      "weight": 0.25,
+      "instructions": "How disciplined is the grid alignment, spacing rhythm, and spatial balance across the interface?",
+      "criteria": [
+        "Disorganized: inconsistent margins, jagged alignment, cramped or awkwardly stranded elements.",
+        "Uneven: basic structure exists, but padding, gutters, or vertical rhythm feel inconsistent across sections.",
+        "Clean and balanced: consistent spacing scale, neat grid alignment, and comfortable breathing room.",
+        "Precision-crafted layout: cohesive spatial rhythm, optical alignment, and harmonious density across the entire viewport."
+      ]
+    },
+    {
+      "id": "typography_and_readability",
+      "weight": 0.20,
+      "instructions": "How refined and comfortable to read is the typography, including font sizing, line height, and text density?",
+      "criteria": [
+        "Poor readability: cramped line spacing, overly small or oversized text, or distracting font clutter.",
+        "Functional but rough: legible overall, yet line lengths, weights, or type pairings feel unrefined.",
+        "Well-set typography: comfortable line height, sensible measure, and clean contrast between headings and body copy.",
+        "Crisp, polished typography: harmonious font pairing, balanced weights, and effortless reading comfort throughout."
+      ]
+    },
+    {
+      "id": "aesthetic_craft_and_polish",
+      "weight": 0.25,
+      "instructions": "How cohesive, intentional, and production-ready is the overall visual design, color palette, and component polish?",
+      "criteria": [
+        "Raw prototype feel: clashing colors, harsh borders, or generic unstyled defaults.",
+        "Acceptable draft: coherent intent, but color harmony, elevation, or component details look dated or generic.",
+        "Polished modern UI: restrained color palette, consistent component styling, and thoughtful micro-details.",
+        "Distinctive, production-grade craft: cohesive palette, refined surfaces and states, and a memorable, intentional visual identity."
+      ]
+    }
+  ]
+}

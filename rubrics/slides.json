@@ -1,0 +1,76 @@
+{
+  "name": "slides",
+  "description": "Presentation decks including PowerPoint, Google Slides, Keynote, Reveal.js, and Marp slides.",
+  "hard_gates": [
+    {
+      "id": "text_overflow_or_overlap",
+      "instructions": "Does any text, table, chart, or graphic overflow the slide boundary or collide with another element on the slide?",
+      "true_description": "Text or visuals extend past the slide edge, collide with headers/footers, or overlap other content unintentionally.",
+      "false_description": "All text, charts, and graphics stay cleanly inside slide margins with zero unintended overlap.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "wall_of_text_overload",
+      "instructions": "Is the slide overwhelmed by a dense wall of tiny body text that is unsuitable for a live presentation?",
+      "true_description": "Dense paragraphs or excessive bullet points fill the slide with cramped, hard-to-scan text.",
+      "false_description": "Text is concise, scannable, and appropriately sized for presentation viewing.",
+      "fail_when": "true",
+      "threshold": 0.30
+    },
+    {
+      "id": "broken_visual_or_placeholder",
+      "instructions": "Does the slide contain leftover placeholder text (e.g., Lorem Ipsum, 'Click to add title'), broken image icons, or visibly corrupted graphics?",
+      "true_description": "Template placeholders, broken images, or glitched shapes appear on the slide.",
+      "false_description": "All slide content and visuals are complete, intentional, and intact.",
+      "fail_when": "true",
+      "threshold": 0.25
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "focal_clarity_and_hierarchy",
+      "weight": 0.30,
+      "instructions": "How immediately clear is the slide's main takeaway and visual hierarchy within a 3-second glance?",
+      "criteria": [
+        "Unclear takeaway: cluttered elements compete equally and the main message is buried.",
+        "Moderately clear: the title is visible, but supporting blocks compete for attention or lack clear ordering.",
+        "Clear focal flow: headline, key takeaway, and supporting evidence are cleanly layered for fast scanning.",
+        "Executive-ready clarity: the single core insight lands instantaneously with an unmistakable visual anchor."
+      ]
+    },
+    {
+      "id": "whitespace_and_layout_balance",
+      "weight": 0.25,
+      "instructions": "How well-proportioned are the slide margins, whitespace, and geometric alignment?",
+      "criteria": [
+        "Cramped or lopsided: elements crowd the edges, alignment is sloppy, and whitespace is either absent or awkward.",
+        "Passable layout: basic columns or sections exist, but margins and spacing feel uneven.",
+        "Balanced composition: generous margins, aligned grids, and purposeful breathing room around content.",
+        "Editorial slide composition: effortless visual balance, crisp alignment, and intentional negative space."
+      ]
+    },
+    {
+      "id": "typography_and_legibility",
+      "weight": 0.20,
+      "instructions": "How legible and well-proportioned is the slide typography for an audience viewing from a distance?",
+      "criteria": [
+        "Hard to read: tiny labels, weak contrast, or inconsistent font styles and sizes.",
+        "Adequate legibility: main headings read well, though subtext, captions, or contrast need refinement.",
+        "Strong legibility: clear type scale, high contrast, and restrained font weight hierarchy.",
+        "Presentation-grade typography: effortless readability from the back of a room with refined typographic rhythm."
+      ]
+    },
+    {
+      "id": "visual_storytelling_and_polish",
+      "weight": 0.25,
+      "instructions": "How compelling, cohesive, and visually polished is the slide's aesthetic and use of visuals/diagrams?",
+      "criteria": [
+        "Generic default look: bare bullet list or clashing colors with minimal visual craft.",
+        "Tidy but plain: consistent basic styling, yet visuals feel templated or uninspiring.",
+        "Polished and cohesive: tasteful palette, well-integrated icons/charts/cards, and refined visual styling.",
+        "Keynote-grade design: cohesive visual language, custom-feeling graphics, and strong aesthetic impact."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "video_frame",
+  "description": "Rendered video frames, motion graphics (Remotion/Manim), screencasts, and edited video clips with subtitles or overlays.",
+  "hard_gates": [
+    {
+      "id": "subtitle_safe_zone_violation",
+      "instructions": "Are subtitles, captions, or lower-third graphics clipped by the frame edge or intruding into unsafe margins where platform UI would obscure them?",
+      "true_description": "Subtitles or lower-thirds touch or cross frame edges, get cut off, or sit awkwardly in unsafe screen margins.",
+      "false_description": "All subtitles and text overlays sit comfortably within clean title-safe margins.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "text_or_graphic_collision",
+      "instructions": "Do on-screen captions, callouts, watermarks, or motion graphic elements unintentionally collide with each other or obscure the main subject's face or focal point?",
+      "true_description": "Overlays stack on top of other text, obscure the speaker's face, or block the primary visual focal point.",
+      "false_description": "Overlays, captions, and visual subjects occupy clean, non-colliding regions.",
+      "fail_when": "true",
+      "threshold": 0.25
+    },
+    {
+      "id": "severe_artifact_or_blank_frame",
+      "instructions": "Does the frame exhibit severe rendering glitches, unintended blank/black regions, missing assets, or distracting compression/aliasing artifacts?",
+      "true_description": "Visible render errors, broken layers, unintended black bars/gaps, or heavy visual corruption.",
+      "false_description": "The frame renders cleanly with intact visual layers and crisp asset quality.",
+      "fail_when": "true",
+      "threshold": 0.25
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "composition_and_framing",
+      "weight": 0.30,
+      "instructions": "How strong is the visual composition, focal framing, and spatial balance of this video frame?",
+      "criteria": [
+        "Awkward framing: subject is poorly placed, unbalanced, or cluttered by distracting background elements.",
+        "Serviceable framing: main subject is visible, but visual balance or depth feels flat or accidental.",
+        "Well-composed frame: clear subject prominence, intentional rule-of-thirds or centered balance, and clean depth.",
+        "Broadcast/cinema-grade composition: compelling focal framing, strong visual flow, and disciplined spatial hierarchy."
+      ]
+    },
+    {
+      "id": "text_and_caption_legibility",
+      "weight": 0.25,
+      "instructions": "How readable and well-integrated are on-screen titles, captions, or graphic callouts against the underlying footage?",
+      "criteria": [
+        "Difficult to read: captions blend into busy backgrounds, use cramped sizing, or lack backing contrast.",
+        "Readable with effort: text is legible on parts of the frame but loses contrast or feels visually slapped on.",
+        "Cleanly legible: strong contrast via subtle shadow/scrim/pill, crisp sizing, and comfortable reading pace.",
+        "Broadcast-quality typography: effortless instant legibility with refined motion-graphic styling integrated into the scene."
+      ]
+    },
+    {
+      "id": "color_lighting_and_contrast",
+      "weight": 0.25,
+      "instructions": "How balanced, natural, and visually appealing are the lighting, exposure, and color grading?",
+      "criteria": [
+        "Poor exposure or color: washed out, muddy, harshly clipped, or unpleasant color casts.",
+        "Acceptable technical quality: properly exposed overall, but flat or slightly inconsistent color tone.",
+        "Pleasing color and contrast: well-balanced exposure, rich tonal separation, and cohesive color palette.",
+        "Cinematic polish: intentional color harmony, crisp contrast, and cohesive mood throughout the frame."
+      ]
+    },
+    {
+      "id": "production_polish",
+      "weight": 0.20,
+      "instructions": "How cohesive and professional does the overall visual production look?",
+      "criteria": [
+        "Amateur draft: mismatched graphic styles, rough edges, or distracting visual clutter.",
+        "Basic edit: functional assembly, but transitions, overlays, or styling feel rough around the edges.",
+        "Professional production: cohesive graphic language, clean edges, and well-paced visual density.",
+        "Studio-grade finish: refined, seamless integration of footage, graphics, and typography."
+      ]
+    }
+  ]
+}
