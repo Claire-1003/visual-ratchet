@@ -12,10 +12,27 @@
 
 Real 3-round run on this repository's own 1280×640 GitHub cover poster (`graphic_design` rubric + `--context` anti-truncation gate, threshold `8.7`, max `3` rounds):
 
-| Round 1 — `v1` (`7.46 / 10` · `KEEP`) | Round 2 — `v2` (`7.86 / 10` · `+0.40` · `KEEP`) | Round 3 — `v3` (`8.01 / 10` · `+0.15` · `STOP_MAX_ROUNDS`) |
-| :---: | :---: | :---: |
-| ![v1 baseline](assets/demo-v1.png) | ![v2 mid-climb](assets/demo-v2.png) | ![v3 locked best](assets/demo-v3.png) |
-| Weakest: `stopping_power_and_focal_point` (6.74) | Weakest: `stopping_power_and_focal_point` (7.21) | All 3 gates clean · Locked best (`8.01`) |
+<table>
+  <thead>
+    <tr>
+      <th width="33%" align="center">Round 1 · <code>v1</code><br/><code>7.46 / 10</code> · <code>KEEP</code></th>
+      <th width="33%" align="center">Round 2 · <code>v2</code><br/><code>7.86 / 10</code> (<code>+0.40</code>) · <code>KEEP</code></th>
+      <th width="33%" align="center">Round 3 · <code>v3</code><br/><code>8.01 / 10</code> (<code>+0.15</code>) · <code>LOCKED</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="33%" align="center"><img src="assets/demo-v1.png" width="100%" alt="v1 baseline" /></td>
+      <td width="33%" align="center"><img src="assets/demo-v2.png" width="100%" alt="v2 mid-climb" /></td>
+      <td width="33%" align="center"><img src="assets/demo-v3.png" width="100%" alt="v3 locked best" /></td>
+    </tr>
+    <tr>
+      <td width="33%" align="center">Weakest: <code>stopping_power</code> (6.74)</td>
+      <td width="33%" align="center">Weakest: <code>stopping_power</code> (7.21)</td>
+      <td width="33%" align="center">All 3 gates clean · Locked (<code>8.01</code>)</td>
+    </tr>
+  </tbody>
+</table>
 
 Real CLI progression from the 3-round run (`content_integrity` ≥ 0.89 every round, zero copy dropped):
 

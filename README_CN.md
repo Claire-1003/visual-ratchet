@@ -12,10 +12,27 @@
 
 以下为本仓库 1280×640 GitHub 封面海报的真实 3 轮爬坡记录（`graphic_design` 标尺 + `--context` 防删字红线，目标阈值 `8.7`，上限 `3` 轮）：
 
-| Round 1 — `v1`（`7.46 / 10` · `KEEP`） | Round 2 — `v2`（`7.86 / 10` · `+0.40` · `KEEP`） | Round 3 — `v3`（`8.01 / 10` · `+0.15` · `STOP_MAX_ROUNDS`） |
-| :---: | :---: | :---: |
-| ![v1 初版](assets/demo-v1.png) | ![v2 爬坡中](assets/demo-v2.png) | ![v3 锁定最佳](assets/demo-v3.png) |
-| 最弱项：`stopping_power_and_focal_point`（6.74） | 最弱项：`stopping_power_and_focal_point`（7.21） | 3 项硬红线全过 · 锁定最佳（`8.01`） |
+<table>
+  <thead>
+    <tr>
+      <th width="33%" align="center">Round 1 · <code>v1</code><br/><code>7.46 / 10</code> · <code>KEEP</code></th>
+      <th width="33%" align="center">Round 2 · <code>v2</code><br/><code>7.86 / 10</code>（<code>+0.40</code>）· <code>KEEP</code></th>
+      <th width="33%" align="center">Round 3 · <code>v3</code><br/><code>8.01 / 10</code>（<code>+0.15</code>）· <code>LOCKED</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="33%" align="center"><img src="assets/demo-v1.png" width="100%" alt="v1 初版" /></td>
+      <td width="33%" align="center"><img src="assets/demo-v2.png" width="100%" alt="v2 爬坡中" /></td>
+      <td width="33%" align="center"><img src="assets/demo-v3.png" width="100%" alt="v3 锁定最佳" /></td>
+    </tr>
+    <tr>
+      <td width="33%" align="center">最弱项：<code>stopping_power</code>（6.74）</td>
+      <td width="33%" align="center">最弱项：<code>stopping_power</code>（7.21）</td>
+      <td width="33%" align="center">3 项硬红线全过 · 锁定（<code>8.01</code>）</td>
+    </tr>
+  </tbody>
+</table>
 
 真实 3 轮爬坡 CLI 打分日志（`content_integrity` 全程 ≥ 0.89，零删字）：
 
